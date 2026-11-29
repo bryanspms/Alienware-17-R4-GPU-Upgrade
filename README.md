@@ -43,8 +43,8 @@ The **Sonnet eGPU Breakaway Box 750ex** supports graphics cards up to **312mm x 
     * [Best Buy — XFX Swift AMD Radeon RX 9060 XT 16GB](https://www.bestbuy.com/site/searchpage.jsp?id=pcat17071&st=9060%20xt)
 
 ### Estimated Hardware Subtotal
-* **$399.99** (Sonnet eGPU Breakaway Box 750ex) + **$749.99** (16GB RX 9060 XT) = **$1,149.98** (before taxes and any store-specific shipping/promotions).
-
+* **$399.99** (Sonnet eGPU Breakaway Box 750ex) + **$749.99** (16GB RX 9060 XT) = **$1,149.98** (before taxes and any store-specific shipping/promotions).<br>
+**NOTE:**  I have broken down the actual cost for this project here: [Project Cost Summary](project-cost-summary.md)
 ---
 
 ## Step-by-Step Setup & GPU Offloading Guide
