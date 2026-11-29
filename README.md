@@ -51,9 +51,11 @@ The **Sonnet eGPU Breakaway Box 750ex** supports graphics cards up to **312mm x 
 
 ### Step 1: Assemble the eGPU and Connect to the Alienware 17 R4
 1. Power down both the eGPU enclosure and your Alienware 17 R4.
-2. Open the Sonnet eGPU Breakaway Box 750ex chassis and seat the **Radeon RX 9060 XT 16GB** firmly into the PCIe slot.
-3. Attach the enclosure's PCIe power cable(s) to the graphics card and close the enclosure.
-4. Connect the Thunderbolt 3 cable between the enclosure and the **Thunderbolt 3** port on your Alienware 17 R4.
+2. Open the Sonnet eGPU Breakaway Box 750ex enclosure
+3. Seat the **Radeon RX 9060 XT 16GB** firmly into the PCIe slot.
+4. Attach the enclosure's PCIe power cable(s) to the graphics card.
+5. Close the enclosure.
+6. Connect the Thunderbolt 3 cable between the enclosure and the **Thunderbolt 3** port on your Alienware 17 R4.
    * *Tip:* If you run Linux, connect and power on the eGPU before booting the laptop so the PCIe bus enumerates cleanly at startup.
 
 ![Setup Diagram](setup-diagram.png)
